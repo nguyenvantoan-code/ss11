@@ -1,0 +1,5 @@
+0000000000000000000000000000000000000000 9001557055e8cd78cce10b38bdccb120413056f2 nguyenvantoan2006 <nguyenvantoan200608@gamil.com> 1798618221 +0700	commit (initial): Initial commit: ex09 starter app
+9001557055e8cd78cce10b38bdccb120413056f2 4fe1ae846b37fcc15209ba0e3f347ec1ca1926eb nguyenvantoan2006 <nguyenvantoan200608@gamil.com> 1798618269 +0700	commit: Test: add characterization tests for untested API behaviors
+4fe1ae846b37fcc15209ba0e3f347ec1ca1926eb 0050668de9d681ac4930b7e62fb13106a2d7e4c7 nguyenvantoan2006 <nguyenvantoan200608@gamil.com> 1798618298 +0700	commit: Refactor: extract booking logic from server/index.js to server/bookings.js
+0050668de9d681ac4930b7e62fb13106a2d7e4c7 dbfe65029d3b9e5f5d92c3dd87dcc84d9ef1c0e4 nguyenvantoan2006 <nguyenvantoan200608@gamil.com> 1798618317 +0700	commit: Docs: add answers.md, ai-log.md, and test evidence
+dbfe65029d3b9e5f5d92c3dd87dcc84d9ef1c0e4 1f1fb1d2bf17ad608a6367282a27e39ad84adf73 nguyenvantoan2006 <nguyenvantoan200608@gamil.com> 1798619546 +0700	commit: Docs: add 3 web screen screenshots to evidence

@@ -1,0 +1,5 @@
+0000000000000000000000000000000000000000 ab88bc0483a9be657fde592bd58c06cc6d5550fb nguyenvantoan2006 <nguyenvantoan200608@gamil.com> 1798617911 +0700	commit (initial): Initial commit: ex06 starter app
+ab88bc0483a9be657fde592bd58c06cc6d5550fb 7f7048ed5983d972744c432fe9ba83b48beaa42c nguyenvantoan2006 <nguyenvantoan200608@gamil.com> 1798617937 +0700	commit: Red: add tests for cancel-started criteria
+7f7048ed5983d972744c432fe9ba83b48beaa42c 18e18987fe4149ea3080b944cca568b6fc05b131 nguyenvantoan2006 <nguyenvantoan200608@gamil.com> 1798617974 +0700	commit: Green: reject cancelling started or past bookings
+18e18987fe4149ea3080b944cca568b6fc05b131 02e176c8449e39766905426618e7e95a4d9c1410 nguyenvantoan2006 <nguyenvantoan200608@gamil.com> 1798617988 +0700	commit: Refactor: extract getServerNow and isBookingUnstarted helpers
+02e176c8449e39766905426618e7e95a4d9c1410 d3fd20a3244bf0536a531e68aeca7bc8b8278a77 nguyenvantoan2006 <nguyenvantoan200608@gamil.com> 1798618076 +0700	commit: Docs: add answers.md, ai-log.md, and test evidence
